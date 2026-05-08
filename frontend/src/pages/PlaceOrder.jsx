@@ -1,7 +1,5 @@
-import React from 'react';
-
-const PlaceOrderPage = () => {
-	return <div>PlaceOrderPage</div>;
+const PlaceOrder = () => {
+	return <div>PlaceOrder</div>;
 };
 
-export default PlaceOrderPage;
+export default PlaceOrder;

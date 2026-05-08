@@ -1,7 +1,5 @@
-import React from 'react';
-
-const ContactPage = () => {
-	return <div>ContactPage</div>;
+const Contact = () => {
+	return <div>Contact</div>;
 };
 
-export default ContactPage;
+export default Contact;

@@ -1,71 +1,68 @@
-import {
-	Routes,
-	Route,
-	RouterProvider,
-	createBrowserRouter,
-} from 'react-router-dom';
+import { RouterProvider, createBrowserRouter } from "react-router-dom";
 
-import RootLayout from './pages/Root';
-import HomePage from './pages/Home';
-import CollectionPage from './pages/Collection';
-import AboutPage from './pages/About';
-import ContactPage from './pages/Contact';
-import ProductPage from './pages/Product';
-import CartPage from './pages/Cart';
-import LoginPage from './pages/Login';
-import PlaceOrderPage from './pages/PlaceOrder';
-import OrderPage from './pages/Order';
+import RootLayout from "./pages/RootLayout";
+import Home from "./pages/Home";
+import Collection from "./pages/Collection";
+import About from "./pages/About";
+import Contact from "./pages/Contact";
+import Product from "./pages/Product";
+import Cart from "./pages/Cart";
+import Login from "./pages/Login";
+import PlaceOrder from "./pages/PlaceOrder";
+import Orders from "./pages/Orders";
 
 const router = createBrowserRouter([
 	{
-		path: '/',
+		path: "/",
 		element: <RootLayout />,
 		children: [
 			{
 				index: true,
-				path: '',
-				element: <HomePage />,
+				path: "",
+				element: <Home />,
 			},
 			{
-				path: 'collection',
-				element: <CollectionPage />,
+				path: "collection",
+				element: <Collection />,
 			},
 			{
-				path: 'about',
-				element: <AboutPage />,
+				path: "about",
+				element: <About />,
 			},
 			{
-				path: 'contact',
-				element: <ContactPage />,
+				path: "contact",
+				element: <Contact />,
 			},
 			{
-				path: 'product/:productId',
-				element: <ProductPage />,
+				path: "product/:productId",
+				element: <Product />,
 			},
 			{
-				path: 'cart',
-				element: <CartPage />,
+				path: "cart",
+				element: <Cart />,
 			},
 			{
-				path: 'login',
-				element: <LoginPage />,
+				path: "login",
+				element: <Login />,
 			},
 			{
-				path: 'place-order',
-				element: <PlaceOrderPage />,
+				path: "place-order",
+				element: <PlaceOrder />,
 			},
 			{
-				path: 'orders',
-				element: <OrderPage />,
+				path: "orders",
+				element: <Orders />,
 			},
 		],
 	},
 ]);
 
-export default function App() {
+const App = () => {
 	return (
 		<>
 			<RouterProvider router={router}></RouterProvider>
 		</>
 	);
-}
+};
+
+export default App;
